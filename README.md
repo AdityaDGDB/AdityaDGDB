@@ -8,8 +8,7 @@ Currently Data Analyst at **SVF Entertainment (Hoichoi)**, working with music st
 and building AI assistants used by content, music and ad-sales teams.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-adityadgayen-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/adityadgayen)
-![Location](https://img.shields.io/badge/Kolkata%20%7C%20Bengaluru-475569?style=flat-square)
-![Open to](https://img.shields.io/badge/Open%20to-AI%20Product%20roles-0F766E?style=flat-square)
+
 
 ---
 
