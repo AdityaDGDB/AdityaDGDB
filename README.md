@@ -1,6 +1,6 @@
 ## Aditya Gayen
 
-**Data Analyst moving into AI Product Management.** I build AI-powered tools on top of real business
+**Data professional moving into AI Product and research.** I build AI-powered tools on top of real business
 data and evaluate them the way products should be evaluated: against a clear problem, a defined user
 and measurable outcomes.
 
