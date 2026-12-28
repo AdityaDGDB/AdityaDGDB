@@ -26,7 +26,7 @@ Tools for recurring product management work, each built around one principle of 
 
 | Project | Description |
 |---|---|
-| [Ask Cadence](https://github.com/AdityaDGDB/ask-cadence) | Natural-language analytics over 200k streaming events. Gemini writes read-only SQL, charts the result and shows the query behind every answer. |
+| [Ask Cadence](https://github.com/AdityaDGDB/ask-cadence) | Retrieval-augmented analytics over an Excel workbook of 200k streaming events. Definitions and notes are retrieved from the workbook, numbers come from read-only SQL, and every answer cites its source rows. |
 | [Music Streaming Analytics](https://github.com/AdityaDGDB/music-streaming-analytics) | Power BI report on the same dataset: star schema, 50+ DAX measures, version-controlled `.pbip` project, and product recommendations derived from the insights. |
 
 ---
