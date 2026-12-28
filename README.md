@@ -37,7 +37,7 @@ Tools for recurring product management work, each built around one principle of 
 - **Keep numbers deterministic.** Language models classify and summarise; figures come from queries and code.
 - **Make results verifiable.** Every AI answer exposes its SQL, source records or rationale.
 - **Evaluate before shipping.** Prompt and model changes are tested against a fixed set of cases.
-- **Design for immediate use.** Every project runs with one command and works without an API key.
+- **Design for immediate use.** Every project runs with one command, and the product toolkit works without an API key.
 
 ### Skills
 
