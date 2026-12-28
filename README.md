@@ -15,18 +15,19 @@ and building AI assistants used by content, music and ad-sales teams.
 ### Product toolkit
 
 Tools for recurring product management work, each built around one principle of AI product design.
+All of them run live in the browser, with no sign-in or API key needed.
 
 | Project | Purpose | Principle |
 |---|---|---|
-| [PRD Review Panel](https://github.com/AdityaDGDB/prd-review-panel) | Cross-functional review of a product spec (engineering, design, data science, finance, legal) with a readiness score and recommended actions | Separate perspectives expose trade-offs a single reviewer averages away |
-| [App Review Insights](https://github.com/AdityaDGDB/app-review-insights) | Groups app-store reviews into themes and ranks opportunities with RICE | The model classifies; the code calculates. Every figure traces to source reviews |
-| [Prompt A/B Evaluation](https://github.com/AdityaDGDB/prompt-ab-eval) | Compares prompt variants on a fixed test set with a position-controlled LLM judge | Prompt changes are product changes and need controlled evaluation |
+| [PRD Review Panel](https://github.com/AdityaDGDB/prd-review-panel)<br>[Live demo](https://prd-review-panel.streamlit.app) | Cross-functional review of a product spec (engineering, design, data science, finance, legal) with a readiness score and recommended actions | Separate perspectives expose trade-offs a single reviewer averages away |
+| [App Review Insights](https://github.com/AdityaDGDB/app-review-insights)<br>[Live demo](https://adityadgdb-review-insights.streamlit.app) | Groups app-store reviews into themes and ranks opportunities with RICE | The model classifies; the code calculates. Every figure traces to source reviews |
+| [Prompt A/B Evaluation](https://github.com/AdityaDGDB/prompt-ab-eval)<br>[Live demo](https://prompt-ab-test.streamlit.app) | Compares prompt variants on a fixed test set with a position-controlled LLM judge | Prompt changes are product changes and need controlled evaluation |
 
 ### Analytics and AI assistants
 
 | Project | Description |
 |---|---|
-| [Ask Cadence](https://github.com/AdityaDGDB/ask-cadence) | Retrieval-augmented analytics over an Excel workbook of 200k streaming events. Definitions and notes are retrieved from the workbook, numbers come from read-only SQL, and every answer cites its source rows. |
+| [Ask Cadence](https://github.com/AdityaDGDB/ask-cadence)<br>[Live demo](https://ask-cadence.streamlit.app) | Retrieval-augmented analytics over an Excel workbook of 200k streaming events. Definitions and notes are retrieved from the workbook, numbers come from read-only SQL, and every answer cites its source rows. |
 | [Music Streaming Analytics](https://github.com/AdityaDGDB/music-streaming-analytics) | Power BI report on the same dataset: star schema, 50+ DAX measures, version-controlled `.pbip` project, and product recommendations derived from the insights. |
 
 ---
