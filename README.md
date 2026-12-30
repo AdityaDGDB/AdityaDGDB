@@ -16,59 +16,68 @@ Currently Data Analyst at **SVF Entertainment (Hoichoi)**, working with music st
 Tools for recurring product management work, each built around one principle of AI product design.
 All of them run live in the browser, with no sign-in or API key needed.
 
-<table>
-<tr>
-<td width="50%"><a href="https://prd-review-panel.streamlit.app"><img src="./assets/prd-review-panel.webp" width="100%" alt="PRD Review Panel" /></a></td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/AdityaDGDB/prd-review-panel">PRD Review Panel</a></h3>
-<p><b>Purpose</b><br>Cross-functional review of a product spec (engineering, design, data science, finance, legal) with a readiness score and recommended actions</p>
-<b>Principle</b><br>Separate perspectives expose trade-offs a single reviewer averages away
-<br><br>
-<a href="https://prd-review-panel.streamlit.app"><b>Live demo</b></a>
-</td>
-</tr>
-<tr>
-<td width="50%"><a href="https://adityadgdb-review-insights.streamlit.app"><img src="./assets/app-review-insights.webp" width="100%" alt="App Review Insights" /></a></td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/AdityaDGDB/app-review-insights">App Review Insights</a></h3>
-<p><b>Purpose</b><br>Groups app-store reviews into themes and ranks opportunities with RICE</p>
-<b>Principle</b><br>The model classifies; the code calculates. Every figure traces to source reviews
-<br><br>
-<a href="https://adityadgdb-review-insights.streamlit.app"><b>Live demo</b></a>
-</td>
-</tr>
-<tr>
-<td width="50%"><a href="https://prompt-ab-test.streamlit.app"><img src="./assets/prompt-ab-eval.webp" width="100%" alt="Prompt A/B Evaluation" /></a></td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/AdityaDGDB/prompt-ab-eval">Prompt A/B Evaluation</a></h3>
-<p><b>Purpose</b><br>Compares prompt variants on a fixed test set with a position-controlled LLM judge</p>
-<b>Principle</b><br>Prompt changes are product changes and need controlled evaluation
-<br><br>
-<a href="https://prompt-ab-test.streamlit.app"><b>Live demo</b></a>
-</td>
-</tr>
-</table>
+### [PRD Review Panel](https://github.com/AdityaDGDB/prd-review-panel) &nbsp;&middot;&nbsp; **[Live demo](https://prd-review-panel.streamlit.app)**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/prd-review-panel-dark.svg" />
+  <img src="./assets/prd-review-panel-light.svg" width="100%" alt="How it works: a draft spec goes to five AI reviewers (engineering, design, data science, finance, legal), who return a readiness score and what to fix first." />
+</picture>
+
+**Purpose:** Cross-functional review of a product spec (engineering, design, data science, finance, legal) with a readiness score and recommended actions
+
+**Principle:** Separate perspectives expose trade-offs a single reviewer averages away
+
+<br>
+
+### [App Review Insights](https://github.com/AdityaDGDB/app-review-insights) &nbsp;&middot;&nbsp; **[Live demo](https://adityadgdb-review-insights.streamlit.app)**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/app-review-insights-dark.svg" />
+  <img src="./assets/app-review-insights-light.svg" width="100%" alt="How it works: app-store reviews are grouped into themes and counted, then ranked into a to-do list using reach, impact, confidence and effort." />
+</picture>
+
+**Purpose:** Groups app-store reviews into themes and ranks opportunities with RICE
+
+**Principle:** The model classifies; the code calculates. Every figure traces to source reviews
+
+<br>
+
+### [Prompt A/B Evaluation](https://github.com/AdityaDGDB/prompt-ab-eval) &nbsp;&middot;&nbsp; **[Live demo](https://prompt-ab-test.streamlit.app)**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/prompt-ab-eval-dark.svg" />
+  <img src="./assets/prompt-ab-eval-light.svg" width="100%" alt="How it works: two prompts answer the same 8 test cases, an AI judge compares them twice in both orders, and a prompt wins only when both readings agree. In the recorded run Prompt B won 5 of 8." />
+</picture>
+
+**Purpose:** Compares prompt variants on a fixed test set with a position-controlled LLM judge
+
+**Principle:** Prompt changes are product changes and need controlled evaluation
+
+<br>
 
 ## Analytics and AI assistants
 
-<table>
-<tr>
-<td width="50%"><a href="https://ask-cadence.streamlit.app"><img src="./assets/ask-cadence.webp" width="100%" alt="Ask Cadence" /></a></td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/AdityaDGDB/ask-cadence">Ask Cadence</a></h3>
+### [Ask Cadence](https://github.com/AdityaDGDB/ask-cadence) &nbsp;&middot;&nbsp; **[Live demo](https://ask-cadence.streamlit.app)**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/ask-cadence-dark.svg" />
+  <img src="./assets/ask-cadence-light.svg" width="100%" alt="How it works: ask a question in plain English; the app finds definitions in the Excel workbook, runs a read-only SQL query for the number, and answers with source rows and SQL shown." />
+</picture>
+
 Retrieval-augmented analytics over an Excel workbook of 200k streaming events. Definitions and notes are retrieved from the workbook, numbers come from read-only SQL, and every answer cites its source rows.
-<br><br>
-<a href="https://ask-cadence.streamlit.app"><b>Live demo</b></a>
-</td>
-</tr>
-<tr>
-<td width="50%"><a href="https://github.com/AdityaDGDB/music-streaming-analytics"><img src="./assets/music-streaming-analytics.webp" width="100%" alt="Music Streaming Analytics" /></a></td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/AdityaDGDB/music-streaming-analytics">Music Streaming Analytics</a></h3>
-Power BI report on the same dataset: star schema, 50+ DAX measures, version-controlled <code>.pbip</code> project, and product recommendations derived from the insights.
-</td>
-</tr>
-</table>
+
+<br>
+
+### [Music Streaming Analytics](https://github.com/AdityaDGDB/music-streaming-analytics)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/music-streaming-analytics-dark.svg" />
+  <img src="./assets/music-streaming-analytics-light.svg" width="100%" alt="How it works: 200k plays and 1.2k tracks are connected in a star schema with 50+ measures and shown in a four-page report." />
+</picture>
+
+Power BI report on the same dataset: star schema, 50+ DAX measures, version-controlled `.pbip` project, and product recommendations derived from the insights.
+
+<br>
 
 ## Approach
 
